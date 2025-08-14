@@ -3,6 +3,7 @@ Welcome to my mini personal project!
 Below are the results of my analysis in Python using Jupyter Notebook
 
 🛫 NEW ZEALAND INTERNATIONAL TRAVEL ANALYSIS
+   Data Science Project tailored for Air New Zealand (hypothetical use)
    Demonstrating: Data Analysis • Business Insights • Strategic Thinking
 ======================================================================
 🔄 Loading and cleaning data...
@@ -121,4 +122,4 @@ Passenger Volume by Airport:
 
 Thanks! Hope you enjoyed the insights. 
 
--Zoya 
+-Zoya
