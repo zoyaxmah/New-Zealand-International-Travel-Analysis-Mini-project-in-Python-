@@ -104,6 +104,8 @@ Passenger Volume by Airport:
 
 📊 Creating visualisations...
 
+<img width="1990" height="1573" alt="image" src="https://github.com/user-attachments/assets/87be9161-e90f-4840-9f66-f89246ad663a" />
+
 
 🚀 ADDITIONAL ANALYSIS IDEAS:
    • Time series forecasting for passenger demand
