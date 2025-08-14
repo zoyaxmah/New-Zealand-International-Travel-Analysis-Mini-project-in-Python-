@@ -1,6 +1,8 @@
 Welcome to my mini personal project! 
+Datasets from from Stats NZ: Provisional international travel statistics – week ended 20 July 2025
+https://www.stats.govt.nz/indicators/international-travel-provisional/
 
-Below are the results of my analysis in Python using Jupyter Notebook
+Below are the results of my analysis in Python (using Jupyter Notebook)
 
 🛫 NEW ZEALAND INTERNATIONAL TRAVEL ANALYSIS
    Data Science Project tailored for Air New Zealand (hypothetical use)
